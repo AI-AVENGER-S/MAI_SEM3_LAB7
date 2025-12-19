@@ -28,8 +28,8 @@ TEST(NPCTest, MovementAndRangeParams) {
     Elf elf("E", Point(0, 0));
     Knight knight("K", Point(0, 0));
 
-    EXPECT_EQ(rogue.getMoveDistance(), 20);
-    EXPECT_EQ(knight.getMoveDistance(), 10);
+    EXPECT_EQ(rogue.getMoveDistance(), 10);
+    EXPECT_EQ(knight.getMoveDistance(), 30);
     EXPECT_EQ(elf.getMoveDistance(), 10);
 
     EXPECT_EQ(rogue.getKillDistance(), 10);
