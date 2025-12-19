@@ -1,0 +1,5 @@
+/Users/artems/Desktop/c++_labs/MAI_SEM3_LAB7/lab7/build/CMakeFiles/lab7_app.dir
+/Users/artems/Desktop/c++_labs/MAI_SEM3_LAB7/lab7/build/CMakeFiles/tests.dir
+/Users/artems/Desktop/c++_labs/MAI_SEM3_LAB7/lab7/build/CMakeFiles/test.dir
+/Users/artems/Desktop/c++_labs/MAI_SEM3_LAB7/lab7/build/CMakeFiles/edit_cache.dir
+/Users/artems/Desktop/c++_labs/MAI_SEM3_LAB7/lab7/build/CMakeFiles/rebuild_cache.dir
